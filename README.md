@@ -1,6 +1,6 @@
 # VAWT BEMT: performance model for vertical-axis wind turbines
 
-A Blade Element Momentum Theory (BEMT) model in Python that predicts the power coefficient $C_P$ of straight-bladed (H-rotor) vertical-axis wind turbines across a range of tip speed ratios $\lambda$. I wrote it for my MEng dissertation at the University of Manchester (2025), where it was validated against measured data from the 500 kW VAWT 850 and a 12 kW H-rotor.
+A Blade Element Momentum Theory (BEMT) model in Python that predicts the power coefficient $C_P$ of straight-bladed (H-rotor) vertical-axis wind turbines across a range of tip speed ratios $\lambda$. I wrote it for my MEng dissertation (2025), where it was validated against measured data from the 500 kW VAWT 850 and a 12 kW H-rotor.
 
 BEMT trades some accuracy for speed. A $C_P$ estimate at one tip speed ratio takes seconds, and a full power curve ($C_P$ against $\lambda$) takes minutes rather than the hours or days needed for an equivalent CFD study, which makes it useful for early-stage design and parameter studies.
 
@@ -87,6 +87,6 @@ In the dissertation, each correction was added in turn and compared against the 
 
 ## Author
 
-Lucas O'Donoghue, MEng Mechanical Engineering, University of Manchester. [LinkedIn](https://www.linkedin.com/in/lucas-o-donoghue-18537636b/)
+Lucas O'Donoghue, MEng Mechanical Engineering. [LinkedIn](https://www.linkedin.com/in/lucas-o-donoghue-18537636b/)
 
 Released under the MIT License.
