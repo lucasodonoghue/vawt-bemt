@@ -2,7 +2,7 @@
 
 A Blade Element Momentum Theory (BEMT) model in Python that predicts the power coefficient $C_P$ of straight-bladed (H-rotor) vertical-axis wind turbines across a range of tip speed ratios $\lambda$. I wrote it for my MEng dissertation at the University of Manchester (2025), where it was validated against measured data from the 500 kW VAWT 850 and a 12 kW H-rotor.
 
-BEMT trades some accuracy for speed. A $C_P$ estimate at one tip speed ratio takes seconds, and a full $C_P$–$\lambda$ curve takes minutes rather than the hours or days needed for an equivalent CFD study, which makes it useful for early-stage design and parameter studies.
+BEMT trades some accuracy for speed. A $C_P$ estimate at one tip speed ratio takes seconds, and a full power curve ($C_P$ against $\lambda$) takes minutes rather than the hours or days needed for an equivalent CFD study, which makes it useful for early-stage design and parameter studies.
 
 ![VAWT 850 validation](docs/figures/vawt850_validation.png)
 
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 python bemt_vawt.py
 ```
 
-This runs the VAWT 850 case and plots the $C_P$–$\lambda$ curve. The tip speed ratios are set by `tsr2` inside `bemt_model`. For a smooth curve, increase the number of points (the dissertation used 50).
+This runs the VAWT 850 case and plots the power curve ($C_P$ against $\lambda$). The tip speed ratios are set by `tsr2` inside `bemt_model`. For a smooth curve, increase the number of points (the dissertation used 50).
 
 ## Inputs
 
